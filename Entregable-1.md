@@ -24,4 +24,10 @@ El beneficio de esta propuesta principalmente es ofrecerles a los fanáticos del
 ### Diagrama de arquitectura MVC
 ![MVC drawio](https://github.com/DavidAgudeloTapias/PopMovies/assets/89041466/58ecf3db-4fc5-49e6-a3ef-48e0b6fda263)
 
+### Pantallazos
+![WhatsApp Image 2024-04-02 at 6 54 34 PM (1)](https://github.com/DavidAgudeloTapias/PopMovies/assets/89041466/1e411a83-610d-48f7-8922-bf0d71dc7213)
+![WhatsApp Image 2024-04-02 at 6 54 12 PM](https://github.com/DavidAgudeloTapias/PopMovies/assets/89041466/ce7823b7-fa8b-4396-bbbd-859f1b6d2e47)
+![58e63b3a-5316-47d8-847a-adbf00ee2471](https://github.com/DavidAgudeloTapias/PopMovies/assets/89041466/aa26686d-06e9-41d2-b6b3-390d7bb788fa)
+
+
 
