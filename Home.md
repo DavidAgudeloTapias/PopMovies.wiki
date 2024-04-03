@@ -18,3 +18,4 @@ PopMovies es un e-commerce innovador enfocado en la venta de películas físicas
 * Filtrar noticias por fecha 
 
 ## Pantallazos
+[Ver pantallazos](https://github.com/DavidAgudeloTapias/PopMovies/wiki/Entregable-1#pantallazos)
