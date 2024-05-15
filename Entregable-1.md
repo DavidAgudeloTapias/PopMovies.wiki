@@ -19,7 +19,7 @@ El alcance de este proyecto esta centrado en la creación de una tienda online d
 El beneficio de esta propuesta principalmente es ofrecerles a los fanáticos del cine y coleccionistas, no simplemente películas, sino una experiencia única, al ofrecer la nostalgia y emoción de disfrutar de una película en formato físico, combinándolo con una experiencia de usuario moderna y simplicidad del proceso, por medio de la plataforma web. La propuesta permitirá que nuestros entusiastas puedan encontrar un mundo dirigido a sus gustos, en donde podrán estar enterados de las noticias relevantes del cine, obteniendo información y tejiendo una comunidad con otros entusiastas. 
 
 ### Diagrama de clases
-![Diagrama de clases - PopMovies](https://github.com/DavidAgudeloTapias/PopMovies/assets/89041466/501f8765-1495-49d5-adda-4d10b3d1a19a)
+![Diagrama de clases - Proyecto Ing  Software](https://github.com/DavidAgudeloTapias/PopMovies/assets/84990769/99fa6359-abbb-4e4c-9dfa-49242b0c8627)
 
 ### Diagrama de arquitectura MVC
 ![MVC drawio](https://github.com/DavidAgudeloTapias/PopMovies/assets/89041466/58ecf3db-4fc5-49e6-a3ef-48e0b6fda263)
