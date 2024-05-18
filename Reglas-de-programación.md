@@ -1,4 +1,4 @@
-## Reglas de GitHub para PopMovies
+## Reglas de repositorio de GitHub para PopMovies
 
 ### Rama Principal
 - No modifiques directamente la rama principal (`main`).
