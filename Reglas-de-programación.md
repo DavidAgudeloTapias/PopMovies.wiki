@@ -27,7 +27,7 @@
 - Usa nombres descriptivos y significativos para todas las variables en `camelCase` (ejemplo: `movieTitle`).
 
 ### Métodos
-- Todos los métodos deben tener un tipo de retorno y cada parámetro debe tener su tipo (ejemplo: `public function show(int $id): View {}`).
+- Todos los métodos deben tener un tipo de retorno y cada parámetro debe tener su tipo (ejemplo: `public function show(int $id): View`).
 
 ### CSS
 - Habrá dos archivos CSS: uno para vistas de usuarios (`app.css`) y otro para vistas de administrador (`admin.css`).
@@ -99,8 +99,7 @@
 
 ### Claves de Idioma
 - Todas las claves estarán en inglés.
-
-- Las claves estarán en snake_case (ejemplo: release_date).
+- Las claves estarán en snake_case (ejemplo: `release_date`).
 - Ejemplo de archivo de idioma:
   ```php
   return [
