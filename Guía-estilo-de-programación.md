@@ -1,47 +1,27 @@
-# Introducción
-El beneficio de esta propuesta principalmente es ofrecerles a los fanáticos del cine y coleccionistas, no simplemente películas, sino una experiencia única, al ofrecer la nostalgia y emoción de disfrutar de una película en formato físico, combinándolo con una experiencia de usuario moderna y simplicidad del proceso, por medio de la plataforma web. La propuesta permitirá que nuestros entusiastas puedan encontrar un mundo dirigido a sus gustos, en donde podrán estar enterados de las noticias relevantes del cine, obteniendo información y tejiendo una comunidad con otros entusiastas. 
+## Uso de Laravel Pint en PopMovies
 
-# Guía de Estilo de Código
+Para mantener un estilo de código coherente en PopMovies, utilizamos **Laravel Pint**. Esta herramienta, basada en PHP-CS-Fixer, asegura que nuestro código siga estándares de estilo limpios y uniformes.
 
-Esta guía detalla las convenciones de nomenclatura, estructura de código, principios de diseño, manejo de errores, seguridad, y prácticas de rendimiento y optimización a seguir.
+### ¿Qué es Laravel Pint?
 
-## Estándares de Nomenclatura
+Laravel Pint es una herramienta que facilita el cumplimiento de las mejores prácticas de estilo de código en proyectos Laravel. Ayuda a mantener el código legible y uniforme.
 
-* **Variables**: Utiliza camelCase, por ejemplo, `newMovie`.
-* **Funciones y Métodos**: camelCase con verbos, como `show` o `purchase`.
-* **Clases**: PascalCase, tal como `CartController`.
-* **Constantes**: En mayúsculas con guiones bajos, ej.: `ADMIN_HOME`.
-* **Migraciones**: snake_case con fecha y acción, ejemplo: `2024_03_31_010313_create_items_table`.
+### Cómo Usar Laravel Pint
 
-## Estructura y Formato del Código (usando Laravel Pint)
+Antes de realizar un merge a la rama principal (`main`), es importante que el código pase por Laravel Pint. Para hacerlo, sigue estos pasos:
 
-* **Indentación**: 4 espacios, evitando tabulaciones.
-* **Líneas**: No más de 120 caracteres.
-* **Espacios**: Después de comas y operadores.
-* **Comentarios**: Solo para aspectos complejos o no obvios.
+1. Abre tu terminal.
+2. Navega al directorio de tu proyecto PopMovies.
+3. Ejecuta el siguiente comando:
 
-## Principios de Diseño y Patrones
+```bash
+./vendor/bin/pint
+```
 
-* Seguir los principios SOLID y DRY.
-* Mantener un MVC estricto; lógica de negocio en Servicios.
+Este comando analizará y corregirá el estilo de tu código según las reglas predefinidas.
 
-## Manejo de Errores y Excepciones
+### Más Información
 
-* Lanzar excepciones específicas como `NotFoundException`, `ValidationException`.
+Para más detalles sobre cómo configurar y utilizar Laravel Pint, consulta la [documentación oficial](https://laravel-docs.com/es/docs/10.x/pint).
 
-## Seguridad
-
-* Validación de entradas en el servidor.
-* Prevenir la exposición de información sensible en errores.
-
-## Uso de Laravel Pint
-
-* Correr `./vendor/bin/pint` antes de cada commit.
-
-## Recursos Adicionales
-
-* Consultar la documentación oficial de Laravel.
-
-## Rendimiento y Optimización
-
-* Implementar Eager Loading en consultas a bases de datos.
+Mantener un estilo de código consistente mejora la calidad y mantenibilidad del proyecto. Asegúrate de seguir estos pasos antes de cada merge a `main`.
