@@ -6,7 +6,7 @@ Para mantener un estilo de código coherente en PopMovies, utilizamos **Laravel 
 
 Laravel Pint es una herramienta que facilita el cumplimiento de las mejores prácticas de estilo de código en proyectos Laravel. Ayuda a mantener el código legible y uniforme.
 
-### Cómo Usar Laravel Pint
+### Cómo usar Laravel Pint
 
 Antes de realizar un merge a la rama principal (`main`), es importante que el código pase por Laravel Pint. Para hacerlo, sigue estos pasos:
 
