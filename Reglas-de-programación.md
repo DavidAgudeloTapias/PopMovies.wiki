@@ -16,17 +16,10 @@
 
 ### Commits
 - Sigue estas guías:
-  - **fix {descripcion}**: Para corregir errores.
-  - **add {descripcion}**: Para nuevas funcionalidades.
-  - **refactor {descripcion}**: Para mejorar o reestructurar código existente.
-- Usa siempre minúsculas.
-
-### Issues
-- Cada issue tendrá una rama vinculada.
-- Los issues deben tener la primera letra en mayúscula (ejemplo: Estructura del proyecto).
-- Todos los issues se cerrarán creando una pull request y vinculando el issue. No cierres los issues manualmente.
-- Todas las pull requests serán revisadas por el arquitecto.
-- Todos los issues se asignarán en el proyecto vinculado a este repositorio.
+  - **Correción {descripcion}**: Para corregir errores.
+  - **{Descripcion} añadida**: Para nuevas funcionalidades.
+  - **Cambio a {descripcion}**: Para mejorar o reestructurar código existente.
+- Iniciar con una mayúscula seguida de minúsculas.
 
 ## Reglas Generales
 
@@ -34,7 +27,7 @@
 - Usa nombres descriptivos y significativos para todas las variables en `camelCase` (ejemplo: `movieTitle`).
 
 ### Métodos
-- Todos los métodos deben tener un tipo de retorno y cada parámetro debe tener su tipo (ejemplo: `public function getMovieDetails(int $id): Movie {}`).
+- Todos los métodos deben tener un tipo de retorno y cada parámetro debe tener su tipo (ejemplo: `public function show(int $id): View {}`).
 
 ### CSS
 - Habrá dos archivos CSS: uno para vistas de usuarios (`app.css`) y otro para vistas de administrador (`admin.css`).
@@ -106,6 +99,8 @@
 
 ### Claves de Idioma
 - Todas las claves estarán en inglés.
+
+- Las claves estarán en snake_case (ejemplo: release_date).
 - Ejemplo de archivo de idioma:
   ```php
   return [
@@ -122,5 +117,3 @@
           'delete' => 'Eliminar',
       ],
   ];
-
-- Las claves estarán en snake_case (ejemplo: release_date).
