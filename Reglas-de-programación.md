@@ -18,7 +18,7 @@
 - Sigue estas guías:
   - **Correción {descripcion}**: Para corregir errores.
   - **{Descripcion} añadida**: Para nuevas funcionalidades.
-  - **Cambio a {descripcion}**: Para mejorar o reestructurar código existente.
+  - **Configuración {descripcion}**: Para mejorar o reestructurar código existente.
 - Iniciar con una mayúscula seguida de minúsculas.
 
 ## Reglas Generales
