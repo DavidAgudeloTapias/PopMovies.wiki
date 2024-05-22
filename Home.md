@@ -10,6 +10,7 @@ PopMovies es un e-commerce innovador enfocado en la venta de películas físicas
 
 ## Entregables
 [Entregable 1](https://github.com/DavidAgudeloTapias/PopMovies/wiki/Entregable-1)
+[Entregable 2](https://github.com/DavidAgudeloTapias/PopMovies/wiki/Entregable-2)
 
 ## Funcionalidades interesantes
 * Filtrar películas por título
